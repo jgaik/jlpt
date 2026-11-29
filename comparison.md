@@ -14,6 +14,32 @@
 - **食事の最中に、電話がかかってきた。** — I got a phone call in the middle of a meal.
 - **読みかけの本を机に置いた。** — I put the book I was halfway through reading on the desk.
 
+### ～始める vs ～終わる vs ～続ける vs ～かける
+
+| Grammar | Meaning / nuance | Main distinction |
+|---|---|---|
+| ～始める | Start doing; begin | Marks the beginning of an action |
+| ～終わる | Finish doing; complete | Marks that an action has been completed |
+| ～続ける | Keep doing; continue | Marks continuation of an action |
+| ～かける | Half-started or half-done | Marks an action left unfinished or only just begun |
+
+- **雨が降り始めた。** — It started raining.
+- **宿題をやり終わった。** — I finished my homework.
+- **彼は走り続けた。** — He kept running.
+- **読みかけの本を机に置いた。** — I left a half-read book on the desk.
+
+### ～っぱなし vs ～続ける vs ～まま
+
+| Grammar | Meaning / nuance | Main distinction |
+|---|---|---|
+| ～っぱなし | Leave as it is; keep doing continuously | Often criticizes an unfinished, neglected, or uninterrupted state |
+| ～続ける | Continue doing | Neutral emphasis on duration or repetition |
+| ～まま | Leave a state unchanged | Maintains a condition while something else happens |
+
+- **窓を開けっぱなしにした。** — I left the window open.
+- **彼はずっと走り続けた。** — He kept running for a long time.
+- **靴を履いたまま部屋に入った。** — I entered the room without taking off my shoes.
+
 ### ～うちに vs ～間に vs ～最中に
 
 | Grammar | Meaning / nuance | Main distinction |
@@ -170,6 +196,18 @@ They often appear together:
 
 ---
 
+### ～からこそ vs ～から vs ～からといって
+
+| Grammar | Meaning / nuance | Main distinction |
+|---|---|---|
+| ～からこそ | Precisely because; exactly because | Emphasizes the reason and why the result is especially strong |
+| ～から | Because; since | Gives an ordinary, direct reason |
+| ～からといって | Just because… does not mean… | Rejects a conclusion based on a reason |
+
+- **失敗したからこそ、学べることがある。** — Precisely because you failed, there are things you can learn.
+- **疲れたから、休む。** — I'm tired, so I'm resting.
+- **安いからといって、すぐに買うべきではない。** — Just because it is cheap doesn't mean you should buy it immediately.
+
 ## Contrast / concession
 
 ### ～のに vs ～くせに vs ～わりに
@@ -256,6 +294,18 @@ The meanings overlap considerably. ～ばかりか often adds a stronger sense o
 
 ---
 
+### ～とか vs ～なんか・～なんて vs ～など
+
+| Grammar | Meaning / nuance | Main distinction |
+|---|---|---|
+| ～とか | Things like; for example | Lists casual examples and does not present the list as complete |
+| ～なんか・～なんて | Things like; such as | Adds modesty, dismissal, surprise, or emotion |
+| ～など | Things like; and so on | Neutral way to give examples |
+
+- **週末は映画とか買い物とかをする。** — On weekends, I do things like watch movies or go shopping.
+- **私なんか、まだまだです。** — Someone like me still has a long way to go.
+- **週末は映画、買い物などをする。** — On weekends, I do things such as watching movies or shopping.
+
 ## Limitation / emphasis
 
 ### ～しかない vs ～ほかはない vs ～ばかり
@@ -314,6 +364,30 @@ The meanings overlap considerably. ～ばかりか often adds a stronger sense o
 
 ---
 
+### ～そうもない vs ～なさそうだ vs ～はずがない
+
+| Grammar | Meaning / nuance | Main distinction |
+|---|---|---|
+| ～そうもない | Doesn't look likely at all | Negative prediction based on the visible situation |
+| ～なさそうだ | Doesn't look like it will happen | Negative appearance form of a verb |
+| ～はずがない | There is no way; cannot be expected | Strong negative conclusion based on logic or evidence |
+
+- **雨はやみそうもない。** — It doesn't look like the rain will stop.
+- **今日は雨が降らなさそうだ。** — It doesn't look like it will rain today.
+- **そんなに簡単な問題が分からないはずがない。** — There's no way you don't understand such an easy problem.
+
+### ～だろうと思う vs ～かと思う vs ～に違いない
+
+| Grammar | Meaning / nuance | Main distinction |
+|---|---|---|
+| ～だろうと思う | I think/suppose that | States an uncertain prediction as the speaker's opinion |
+| ～かと思う | I wonder whether; I think perhaps | More tentative or impression-based |
+| ～に違いない | It must be; surely | Strong confidence based on evidence |
+
+- **明日は雨が降るだろうと思う。** — I think it may rain tomorrow.
+- **雨が降るかと思う。** — I wonder whether it is going to rain.
+- **空が暗い。雨が降るに違いない。** — The sky is dark. It must be going to rain.
+
 ## Probability / certainty
 
 ### ～そうだ vs ～らしい vs ～ようだ
@@ -368,6 +442,18 @@ The meanings overlap considerably. ～ばかりか often adds a stronger sense o
 
 ## Intention / decision / attempt
 
+### ～ように言う・注意する・頼む vs ～ようにする vs ～ことにする
+
+| Grammar | Meaning / nuance | Main distinction |
+|---|---|---|
+| ～ように言う・注意する・頼む | Tell/warn/ask someone to do or not do | Reports an instruction or request directed at another person |
+| ～ようにする | Make an effort; ensure | Describes the speaker's continuing effort or habit |
+| ～ことにする | Decide to | Records a conscious decision |
+
+- **先生は遅刻しないようにと言った。** — The teacher told us not to be late.
+- **毎日運動するようにしている。** — I make an effort to exercise every day.
+- **毎日運動することにした。** — I decided to exercise every day.
+
 ### ～ようとする vs ～ことにする vs ～ようにする
 
 | Grammar | Meaning / nuance | Main distinction |
@@ -401,6 +487,18 @@ The meanings overlap considerably. ～ばかりか often adds a stronger sense o
 - **早く寝たほうがいい。** — You should go to bed early.
 
 ---
+
+### ～ずにはいられない vs ～てはいられない vs ～てなんかいられない
+
+| Grammar | Meaning / nuance | Main distinction |
+|---|---|---|
+| ～ずにはいられない | Cannot help doing; cannot resist | An inner urge forces the action |
+| ～てはいられない | Cannot keep doing; cannot afford to continue | External urgency makes continuing unacceptable |
+| ～てなんかいられない | Cannot possibly keep doing something like that | Adds emphatic rejection or self-determination |
+
+- **その話を聞いて、笑わずにはいられない。** — I can't help laughing when I hear that story.
+- **こんなに遅いから、帰ってはいられない。** — It's this late; I cannot stay.
+- **こんなところで休んでなんかいられない。** — I can't afford to rest in a place like this.
 
 ## Ability / impossibility / necessity
 
@@ -441,6 +539,18 @@ The meanings overlap considerably. ～ばかりか often adds a stronger sense o
 - **暑くてたまらない。** — It's unbearably hot.
 
 ---
+
+### ～ぎみ vs ～っぽい vs ～らしい
+
+| Grammar | Meaning / nuance | Main distinction |
+|---|---|---|
+| ～ぎみ | Slight tendency; signs of | A condition is developing or only partial |
+| ～っぽい | -ish; tends to; seems like | Emphasizes appearance or habitual tendency |
+| ～らしい | Characteristic of; apparently | Fits an expected nature or reports an inferred impression |
+
+- **風邪ぎみだ。** — I'm starting to feel a bit sick.
+- **彼は忘れっぽい。** — He's forgetful.
+- **今日は春らしい天気だ。** — The weather is typical of spring.
 
 ## Appearance / similarity
 
@@ -536,6 +646,20 @@ The meanings overlap considerably. ～ばかりか often adds a stronger sense o
 - **明日は何時に集合するんだっけ。** — What time are we meeting tomorrow again?
 
 ---
+
+### ～させる vs ～させてもらう・～させてくれる vs ～させておく
+
+| Grammar | Meaning / nuance | Main distinction |
+|---|---|---|
+| ～させる | Make or let someone do | General causative; context decides force or permission |
+| ～させてもらう | Be allowed to do | Speaker receives permission |
+| ～させてくれる | Allow the speaker to do | Giver grants permission or an opportunity |
+| ～させておく | Let someone do; leave them doing | Allows action for preparation or without interference |
+
+- **先生は学生に発表させた。** — The teacher made or allowed the students to present.
+- **先生に発表させてもらった。** — I was allowed to present.
+- **先生が発表させてくれた。** — The teacher let me present.
+- **発表前に練習させておいた。** — I had them practise beforehand.
 
 ## Giving / receiving / honorifics
 
