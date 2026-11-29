@@ -1,5 +1,3 @@
-# Grammar
-
 ## ～始める・～終わる・～続ける
 
 **Meaning:** Begin, finish, or continue an action.
@@ -1793,8 +1791,6 @@ The clause 日本に行く describes the content of the dream.
 
 ---
 
-### Additional form / usage
-
 **Form**
 
 - N + という + N
@@ -2483,8 +2479,6 @@ The situation does not guarantee the expected result.
 
 ---
 
-### Additional form / usage
-
 **Form**
 
 - な-adjective + とは限らない
@@ -2757,8 +2751,6 @@ Casual spoken equivalent of 山田さんという人.
 
 ---
 
-### Additional form / usage
-
 **Form**
 
 - N + って
@@ -2805,8 +2797,6 @@ Casual spoken equivalent of 山田さんという人.
 - [[～とのことだ]]
 
 ---
-
-### Additional form / usage
 
 **Form**
 
@@ -2866,8 +2856,6 @@ Casual spoken equivalent of 山田さんという人.
 - [[～とのことだ]]
 
 ---
-
-### Additional form / usage
 
 **Form**
 
@@ -3942,8 +3930,6 @@ The prediction is based on what the speaker knows about him.
 - [[～わけではない]]
 
 ---
-
-### Additional form / usage
 
 **Form**
 
