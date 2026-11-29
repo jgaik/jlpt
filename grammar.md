@@ -94,7 +94,7 @@ Vます-stem + きる / きれない
 **Usage:**
 - きる: complete an action fully, or do it to the very end.
 - きれない: cannot complete the action, often because there is too much of it.
-- Can also express an extreme degree, as in 感謝してもしきれない.
+- Can also express an extreme degree, as in 感謝してもしきれない。
 
 **Examples:**
 
@@ -603,23 +603,23 @@ Related: [[～させてもらう・～させてくれる]], [[敬語]], [[使役
 
 ## ～ように言う・注意する・頼む
 
-### Form
+**Form**
 
 - Vる + ように + 言う
 - Vない + ように + 言う
 - Vる / Vない + ように + 注意する・頼む・伝える...
 
-### Meaning / nuance
+**Meaning / nuance**
 
 Tell, warn, ask, or instruct someone to do or not do something.
 
-### Usage
+**Usage**
 
 Used when reporting instructions, requests, or warnings.
 
 The person receiving the instruction is often marked with **に**.
 
-### Examples
+**Examples**
 
 <details>
 <summary>先生は学生に遅刻しないように言った。</summary>
@@ -651,7 +651,7 @@ The instruction is expressed indirectly using ように.
 頼む expresses a request.
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～てください]] — direct request
 - [[～ようにする]] — make an effort to do something
@@ -661,15 +661,15 @@ The instruction is expressed indirectly using ように.
 
 ## ～と
 
-### Form
+**Form**
 
 - Vる + と
 
-### Meaning / nuance
+**Meaning / nuance**
 
 When / whenever something happens, another result follows naturally or automatically.
 
-### Usage
+**Usage**
 
 Used for:
 - Natural consequences
@@ -679,7 +679,7 @@ Used for:
 
 The result clause generally describes something that happens naturally, rather than a deliberate action or request by the speaker.
 
-### Examples
+**Examples**
 
 <details>
 <summary>このボタンを押すと、ドアが開きます。</summary>
@@ -711,7 +711,7 @@ The result happens automatically.
 The second clause describes a discovery.
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～たら]] — if / when
 - [[～ば]] — if
@@ -721,15 +721,15 @@ The second clause describes a discovery.
 
 ## ～たら
 
-### Form
+**Form**
 
 - Vた + ら
 
-### Meaning / nuance
+**Meaning / nuance**
 
 If / when something happens or has happened.
 
-### Usage
+**Usage**
 
 Used for:
 - Conditions
@@ -739,7 +739,7 @@ Used for:
 
 Unlike ～と, the result can describe the speaker's intention, request, or decision.
 
-### Examples
+**Examples**
 
 <details>
 <summary>時間があったら、映画を見に行きたい。</summary>
@@ -771,7 +771,7 @@ The speaker discovered something after arriving.
 たら can introduce a request.
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～と]] — natural or automatic result
 - [[～ば]] — conditional
@@ -781,16 +781,16 @@ The speaker discovered something after arriving.
 
 ## ～ことがある・～こともある
 
-### Form
+**Form**
 
 - Vる + ことがある
 - Vる + こともある
 
-### Meaning / nuance
+**Meaning / nuance**
 
 Sometimes do something; there are occasions when something happens.
 
-### Usage
+**Usage**
 
 Used to describe occasional experiences or events.
 
@@ -799,7 +799,7 @@ Used to describe occasional experiences or events.
 
 This pattern is different from **Vたことがある**, which means having experienced something in the past.
 
-### Examples
+**Examples**
 
 <details>
 <summary>仕事のあと、友達と食事することがある。</summary>
@@ -831,7 +831,7 @@ Describes an occasional habit.
 ことがある describes something that happens occasionally.
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[Vたことがある]] — have experienced something
 - [[～たり～たりする]] — do things such as...
@@ -841,15 +841,15 @@ Describes an occasional habit.
 
 ## ～たりして
 
-### Form
+**Form**
 
 - Vた + りして
 
-### Meaning / nuance
+**Meaning / nuance**
 
 Do things such as...; sometimes do something unexpected or surprising.
 
-### Usage
+**Usage**
 
 Used to:
 - Give an example of an action
@@ -858,7 +858,7 @@ Used to:
 
 Often appears in casual speech.
 
-### Examples
+**Examples**
 
 <details>
 <summary>休日は映画を見たりして過ごします。</summary>
@@ -890,7 +890,7 @@ Often appears in casual speech.
 たりして can soften or generalize a criticism.
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～たり～たりする]] — list examples of actions
 - [[～なんか]] — something like / such as
@@ -900,22 +900,22 @@ Often appears in casual speech.
 
 ## ～ばよかった
 
-### Form
+**Form**
 
 - Vば + よかった
 
-### Meaning / nuance
+**Meaning / nuance**
 
 I should have done something; it would have been better if...
 
-### Usage
+**Usage**
 
 Used to express:
 - Regret about the past
 - A wish that something had happened differently
 - Advice about what would have been better
 
-### Examples
+**Examples**
 
 <details>
 <summary>もっと早く起きればよかった。</summary>
@@ -947,7 +947,7 @@ The speaker regrets not bringing one.
 のに adds a nuance of criticism or disappointment.
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～たらよかった]] — I wish I had...
 - [[～べきだった]] — should have
@@ -957,7 +957,7 @@ The speaker regrets not bringing one.
 
 ## ～べきだ・～べきN・～べきだった
 
-### Form
+**Form**
 
 - Vる + べきだ
 - Vる + べき + N
@@ -965,11 +965,11 @@ The speaker regrets not bringing one.
 
 For する, both **するべき** and **すべき** are used.
 
-### Meaning / nuance
+**Meaning / nuance**
 
 Should; ought to; something that is expected or appropriate.
 
-### Usage
+**Usage**
 
 Used to express:
 - Duty or responsibility
@@ -978,7 +978,7 @@ Used to express:
 
 べきだった expresses regret or criticism about something that should have been done in the past.
 
-### Examples
+**Examples**
 
 <details>
 <summary>約束は守るべきだ。</summary>
@@ -1010,7 +1010,7 @@ Used to express:
 べきだった expresses regret about a past action.
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～ほうがいい]] — should / had better
 - [[～ばよかった]] — regret
@@ -1020,23 +1020,23 @@ Used to express:
 
 ## ～しかない・～ほかはない
 
-### Form
+**Form**
 
 - Vる + しかない
 - Vる + ほかはない
 
-### Meaning / nuance
+**Meaning / nuance**
 
 There is no choice but to do something; have to do something.
 
-### Usage
+**Usage**
 
 Used when the speaker sees only one possible course of action.
 
 - しかない is common and conversational.
 - ほかはない is slightly more formal or emphatic.
 
-### Examples
+**Examples**
 
 <details>
 <summary>電車がないので、歩くしかない。</summary>
@@ -1068,7 +1068,7 @@ Used when the speaker sees only one possible course of action.
 The speaker accepts the only remaining option.
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～なければならない]] — must
 - [[～ざるを得ない]] — cannot avoid doing
@@ -1078,7 +1078,7 @@ The speaker accepts the only remaining option.
 
 ## ～ことほど～ない
 
-### Form
+**Form**
 
 - N / Vること + ほど + ... + ない
 
@@ -1087,15 +1087,15 @@ Common construction:
 - Nほど...ない
 - Vることほど...ない
 
-### Meaning / nuance
+**Meaning / nuance**
 
 Nothing is as ... as something; there is nothing more ... than...
 
-### Usage
+**Usage**
 
 Used to emphasize that something is the greatest or most extreme example of a quality.
 
-### Examples
+**Examples**
 
 <details>
 <summary>健康ほど大切なものはない。</summary>
@@ -1127,7 +1127,7 @@ Used to emphasize that something is the greatest or most extreme example of a qu
 The comparison means that he is the best or among the best.
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～くらい・～ぐらい]] — approximately / to the extent
 - [[～ほど]] — degree / extent
@@ -1137,20 +1137,20 @@ The comparison means that he is the best or among the best.
 
 ## ～たびに
 
-### Form
+**Form**
 
 - Vる + たびに
 - N + の + たびに
 
-### Meaning / nuance
+**Meaning / nuance**
 
 Every time; whenever something happens.
 
-### Usage
+**Usage**
 
 Used when the same result, feeling, or action occurs repeatedly whenever a particular event happens.
 
-### Examples
+**Examples**
 
 <details>
 <summary>この写真を見るたびに、旅行を思い出す。</summary>
@@ -1182,7 +1182,7 @@ The same memory is triggered each time.
 N + の + たびに describes a repeated event.
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～と]] — whenever / natural result
 - [[～ごとに]] — every / at each interval
@@ -1192,7 +1192,7 @@ N + の + たびに describes a repeated event.
 
 ## ～うちに
 
-### Form
+**Form**
 
 - Vる + うちに
 - Vている + うちに
@@ -1201,18 +1201,18 @@ N + の + たびに describes a repeated event.
 - な-adjective + な + うちに
 - N + の + うちに
 
-### Meaning / nuance
+**Meaning / nuance**
 
 While; during; before a situation changes.
 
-### Usage
+**Usage**
 
 Used to describe:
 - Doing something during a particular period
 - A change that occurs while doing something
 - Taking action before a situation is no longer possible
 
-### Examples
+**Examples**
 
 <details>
 <summary>若いうちに、いろいろな経験をしたい。</summary>
@@ -1244,7 +1244,7 @@ The interest developed naturally during the activity.
 ないうちに means before something happens.
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～間に]] — during a period
 - [[～たびに]] — every time
@@ -1254,23 +1254,23 @@ The interest developed naturally during the activity.
 
 ## ～ついでに
 
-### Form
+**Form**
 
 - Vる + ついでに
 - Vた + ついでに
 - N + の + ついでに
 
-### Meaning / nuance
+**Meaning / nuance**
 
 While doing something; taking the opportunity to do something else.
 
-### Usage
+**Usage**
 
 Used when performing a secondary action during or alongside a main action.
 
 The main action is usually the original reason for the outing or activity.
 
-### Examples
+**Examples**
 
 <details>
 <summary>買い物に行くついでに、郵便局に寄った。</summary>
@@ -1302,7 +1302,7 @@ The second action took advantage of the first trip.
 N + の + ついでに describes an additional activity.
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～ながら]] — while doing
 - [[～うちに]] — during
@@ -1312,18 +1312,18 @@ N + の + ついでに describes an additional activity.
 
 ## ～ていく・～てくる
 
-### Form
+**Form**
 
 - Vて + いく
 - Vて + くる
 
-### Meaning / nuance
+**Meaning / nuance**
 
 ～ていく: move away while doing something; continue or change from now onward.
 
 ～てくる: move toward the speaker while doing something; a change or development up to the present.
 
-### Usage
+**Usage**
 
 Used for:
 - Physical movement
@@ -1331,7 +1331,7 @@ Used for:
 - Continuation of an action or state
 - Changes that have occurred or will occur
 
-### Examples
+**Examples**
 
 <details>
 <summary>鳥が飛んでいった。</summary>
@@ -1363,7 +1363,7 @@ Used for:
 てくる describes a change that has developed up to the present.
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～ている]] — ongoing state or action
 - [[～ようになる]] — come to be able to / become
@@ -1373,22 +1373,22 @@ Used for:
 
 ## ～てからでなければ・～てからでないと
 
-### Form
+**Form**
 
 - Vて + からでなければ + ...ない
 - Vて + からでないと + ...ない
 
-### Meaning / nuance
+**Meaning / nuance**
 
 Unless / only after doing something.
 
-### Usage
+**Usage**
 
 Used when a certain action or condition must be completed before another action is possible.
 
 The following clause usually contains a negative form.
 
-### Examples
+**Examples**
 
 <details>
 <summary>予約してからでなければ、入れません。</summary>
@@ -1420,7 +1420,7 @@ The evaluation is possible only after the experience.
 でなければ emphasizes the necessary prerequisite.
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～てから]] — after doing
 - [[～ないと]] — unless / if not
@@ -1430,22 +1430,22 @@ The evaluation is possible only after the experience.
 
 ## ～ている最中に・～ている最中だ
 
-### Form
+**Form**
 
 - Vている + 最中に
 - Vている + 最中だ
 
-### Meaning / nuance
+**Meaning / nuance**
 
 In the middle of doing something; right in the middle of an activity.
 
-### Usage
+**Usage**
 
 Used to emphasize that an action is actively underway when something else happens.
 
 最中に is often followed by an event that interrupts or occurs during the action.
 
-### Examples
+**Examples**
 
 <details>
 <summary>食事をしている最中に、電話がかかってきた。</summary>
@@ -1477,7 +1477,7 @@ Used to emphasize that an action is actively underway when something else happen
 The event happened during the action.
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～ところ]] — stage of an action
 - [[～間に]] — during
@@ -1487,25 +1487,25 @@ The event happened during the action.
 
 ## ～てなんかいない・～てなんかいられない
 
-### Form
+**Form**
 
 - Vて + なんか + いない
 - Vて + なんか + いられない
 
-### Meaning / nuance
+**Meaning / nuance**
 
 ～てなんかいない: I'm not doing something like that.
 
 ～てなんかいられない: I can't afford to keep doing something like that.
 
-### Usage
+**Usage**
 
 なんか is an informal emphatic expression that can dismiss or downplay the action.
 
 - いない denies that the action is happening.
 - いられない expresses that continuing the action is impossible or inappropriate.
 
-### Examples
+**Examples**
 
 <details>
 <summary>遊んでなんかいないよ。</summary>
@@ -1537,7 +1537,7 @@ The speaker feels that resting is not an option.
 なんか dismisses or minimizes the action.
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～なんか・～なんて]] — something like / such as
 - [[～てはいられない]] — cannot keep doing
@@ -1547,21 +1547,21 @@ The speaker feels that resting is not an option.
 
 ## ～ないではいられない
 
-### Form
+**Form**
 
 - Vない + ではいられない
 
-### Meaning / nuance
+**Meaning / nuance**
 
 Cannot help doing something; cannot refrain from doing something.
 
-### Usage
+**Usage**
 
 Used when an emotion, impulse, or situation makes it impossible to suppress an action.
 
 Often used with verbs expressing feelings or reactions.
 
-### Examples
+**Examples**
 
 <details>
 <summary>その話を聞いて、笑わないではいられなかった。</summary>
@@ -1593,7 +1593,7 @@ The feeling naturally leads to the action.
 The speaker cannot hold back the reaction.
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～ずにはいられない]] — cannot help doing
 - [[～てなんかいられない]] — cannot afford to keep doing
@@ -1603,7 +1603,7 @@ The speaker cannot hold back the reaction.
 
 ## ～ずに
 
-### Form
+**Form**
 
 - Vない → Vずに
 
@@ -1611,17 +1611,17 @@ Exceptions:
 - する → せずに
 - 来る → 来ずに（こずに）
 
-### Meaning / nuance
+**Meaning / nuance**
 
 Without doing something; instead of doing something.
 
-### Usage
+**Usage**
 
 Used to describe an action performed without doing another action first or alongside it.
 
 The subject is usually the same in both actions.
 
-### Examples
+**Examples**
 
 <details>
 <summary>朝ご飯を食べずに、家を出た。</summary>
@@ -1653,7 +1653,7 @@ The first action was omitted.
 ずに describes the manner in which the action is performed.
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～ないで]] — without doing
 - [[～てから]] — after doing
@@ -1663,7 +1663,7 @@ The first action was omitted.
 
 ## ～ずにはいられない
 
-### Form
+**Form**
 
 - Vない → Vずにはいられない
 
@@ -1671,17 +1671,17 @@ Exceptions:
 - する → せずにはいられない
 - 来る → 来ずにはいられない（こずにはいられない）
 
-### Meaning / nuance
+**Meaning / nuance**
 
 Cannot help doing something; cannot stop oneself from doing something.
 
-### Usage
+**Usage**
 
 Used when an emotion, impulse, or strong desire makes an action unavoidable.
 
 Similar to [[～ないではいられない]].
 
-### Examples
+**Examples**
 
 <details>
 <summary>この曲を聞くと、踊らずにはいられない。</summary>
@@ -1713,7 +1713,7 @@ The reaction was impossible to suppress.
 せず is the special negative form of する used with ず.
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～ないではいられない]] — cannot help doing
 - [[～てなんかいられない]] — cannot afford to keep doing
@@ -1723,15 +1723,15 @@ The reaction was impossible to suppress.
 
 ## ～なさそうだ
 
-### Form
+**Form**
 
 - Vない → なさそうだ
 
-### Meaning / nuance
+**Meaning / nuance**
 
 It doesn't seem that something will happen; something doesn't look likely.
 
-### Usage
+**Usage**
 
 Used to make a negative prediction based on appearance or circumstances.
 
@@ -1741,7 +1741,7 @@ Compare:
 - 行きそうだ — looks like someone will go
 - 行かなさそうだ — doesn't look like someone will go
 
-### Examples
+**Examples**
 
 <details>
 <summary>今日は雨が降らなさそうだ。</summary>
@@ -1773,7 +1773,7 @@ The speaker predicts that rain is unlikely.
 The speaker expects the task to take considerable effort.
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～そうにない]] — doesn't seem likely
 - [[～そうだ]] — looks like / seems
@@ -1783,21 +1783,21 @@ The speaker expects the task to take considerable effort.
 
 ## ～というN
 
-### Form
+**Form**
 
 - Plain form + という + N
 
-### Meaning / nuance
+**Meaning / nuance**
 
 A N that says / means / is described as...
 
-### Usage
+**Usage**
 
 Used to introduce or identify a noun through a preceding statement, idea, name, or description.
 
 The clause before という explains what the noun refers to.
 
-### Examples
+**Examples**
 
 <details>
 <summary>日本に行くという夢がある。</summary>
@@ -1829,7 +1829,7 @@ The clause 日本に行く describes the content of the dream.
 という identifies the name or wording of an expression.
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～ということ]]
 - [[～と呼ばれる]]
@@ -1839,22 +1839,22 @@ The clause 日本に行く describes the content of the dream.
 
 ## ～だろうと思う
 
-### Form
+**Form**
 
 - Plain form + だろうと思う
 - な-adjective / N + だろうと思う
 
-### Meaning / nuance
+**Meaning / nuance**
 
 I think that...; I suppose that...
 
-### Usage
+**Usage**
 
 Used to express a prediction or assumption with some uncertainty.
 
 だろう expresses an expectation, while と思う presents it as the speaker's opinion.
 
-### Examples
+**Examples**
 
 <details>
 <summary>明日は雨が降るだろうと思う。</summary>
@@ -1886,7 +1886,7 @@ The speaker makes a prediction rather than stating a certainty.
 The speaker expresses a judgment with some uncertainty.
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～と思う]]
 - [[～に違いない]]
@@ -1896,16 +1896,16 @@ The speaker expresses a judgment with some uncertainty.
 
 ## ～ということだ・～とのことだ
 
-### Form
+**Form**
 
 - Plain form + ということだ
 - Plain form + とのことだ
 
-### Meaning / nuance
+**Meaning / nuance**
 
 It means that...; I heard that...
 
-### Usage
+**Usage**
 
 Used to:
 - Summarize or explain the meaning of a statement
@@ -1913,7 +1913,7 @@ Used to:
 
 とのことだ is commonly used when reporting information received from someone else.
 
-### Examples
+**Examples**
 
 <details>
 <summary>彼は来月日本に引っ越すということだ。</summary>
@@ -1938,14 +1938,14 @@ Used to:
 <details>
 <summary>彼は試験に合格したということを聞いた。</summary>
 
-**Reading:** かれはしけんにごうかくしたということをきいた。
+**Reading:** かれはしけんにごうかくしたということを聞いた。
 
 **Translation:** I heard that he passed the exam.
 
 ということ turns the preceding statement into a noun-like piece of information.
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～そうだ・～とのことだ]]
 - [[～というN]]
@@ -1955,16 +1955,16 @@ Used to:
 
 ## ～ために
 
-### Form
+**Form**
 
 - Vる + ために
 - N + の + ために
 
-### Meaning / nuance
+**Meaning / nuance**
 
 For the purpose of; in order to; because of.
 
-### Usage
+**Usage**
 
 Used to express:
 - Purpose: doing something in order to achieve a goal
@@ -1972,7 +1972,7 @@ Used to express:
 
 With purpose, the subject of the main action is generally the same as the subject of the purpose.
 
-### Examples
+**Examples**
 
 <details>
 <summary>日本で働くために、日本語を勉強している。</summary>
@@ -2004,7 +2004,7 @@ The first clause states the goal of the action.
 N + の + ために expresses a cause.
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～ように]]
 - [[～ので・～から]]
@@ -2014,23 +2014,23 @@ N + の + ために expresses a cause.
 
 ## ～に決まっている
 
-### Form
+**Form**
 
 - Plain form + に決まっている
 - N + に決まっている
 - な-adjective + に決まっている
 
-### Meaning / nuance
+**Meaning / nuance**
 
 It is definitely...; there's no doubt that...
 
-### Usage
+**Usage**
 
 Used when the speaker is strongly convinced about something.
 
 Often expresses an obvious conclusion or a confident judgment.
 
-### Examples
+**Examples**
 
 <details>
 <summary>そんなに練習したのだから、上手になるに決まっている。</summary>
@@ -2062,7 +2062,7 @@ The speaker considers the result inevitable.
 The speaker draws a confident conclusion from the situation.
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～に違いない]]
 - [[～はずだ]]
@@ -2072,23 +2072,23 @@ The speaker draws a confident conclusion from the situation.
 
 ## ～はず
 
-### Form
+**Form**
 
 - Plain form + はず
 - N + の + はず
 - な-adjective + な + はず
 
-### Meaning / nuance
+**Meaning / nuance**
 
 Should; expected to; supposed to.
 
-### Usage
+**Usage**
 
 Used when the speaker expects something based on knowledge, evidence, or a logical reason.
 
 はずだ expresses an expectation, not necessarily a confirmed fact.
 
-### Examples
+**Examples**
 
 <details>
 <summary>彼はもう家に着いたはずだ。</summary>
@@ -2120,7 +2120,7 @@ The speaker expects this based on the circumstances.
 はずがない expresses a strong negative expectation.
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～に違いない]]
 - [[～に決まっている]]
@@ -2130,22 +2130,22 @@ The speaker expects this based on the circumstances.
 
 ## ～ようなら・～ようだったら
 
-### Form
+**Form**
 
 - Plain form + ようなら
 - Plain form + ようだったら
 
-### Meaning / nuance
+**Meaning / nuance**
 
 If it seems that...; if the situation is such that...
 
-### Usage
+**Usage**
 
 Used when making a decision or recommendation based on how a situation appears or develops.
 
 Often introduces a condition that the speaker observes or anticipates.
 
-### Examples
+**Examples**
 
 <details>
 <summary>体調が悪いようなら、今日は休んでください。</summary>
@@ -2177,7 +2177,7 @@ Often introduces a condition that the speaker observes or anticipates.
 The speaker offers help depending on the situation.
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～たら]]
 - [[～なら]]
@@ -2187,16 +2187,16 @@ The speaker offers help depending on the situation.
 
 ## ～かと思う
 
-### Form
+**Form**
 
 - Plain form + かと思う
 - Plain form + かと思って
 
-### Meaning / nuance
+**Meaning / nuance**
 
 I wonder whether...; I think perhaps...; just when I thought...
 
-### Usage
+**Usage**
 
 Used to express:
 - A thought or impression
@@ -2205,7 +2205,7 @@ Used to express:
 
 The exact meaning depends on the context.
 
-### Examples
+**Examples**
 
 <details>
 <summary>もう終わったかと思う。</summary>
@@ -2237,7 +2237,7 @@ The exact meaning depends on the context.
 かと思うほど expresses an impression reaching an extreme degree.
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～かと思った]]
 - [[～だろうと思う]]
@@ -2247,22 +2247,22 @@ The exact meaning depends on the context.
 
 ## ～でしょうか
 
-### Form
+**Form**
 
 - Plain form + でしょうか
 - N / な-adjective + でしょうか
 
-### Meaning / nuance
+**Meaning / nuance**
 
 I wonder if...; could it be...?; would you...?
 
-### Usage
+**Usage**
 
 Used to make a polite or indirect question.
 
 Compared with ですか, でしょうか sounds more tentative, considerate, or formal.
 
-### Examples
+**Examples**
 
 <details>
 <summary>明日は雨が降るでしょうか。</summary>
@@ -2294,7 +2294,7 @@ The speaker asks politely and somewhat tentatively.
 でしょうか softens a request.
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～ですか]]
 - [[～てもらえませんか]]
@@ -2304,25 +2304,25 @@ The speaker asks politely and somewhat tentatively.
 
 ## ～はずがない・～わけがない
 
-### Form
+**Form**
 
 - Plain form + はずがない
 - Plain form + わけがない
 - N + の + はずがない / わけがない
-- な-adjective + な + はずがない / わけがない
+- な-adjective + な + はずがない / ォけがない
 
-### Meaning / nuance
+**Meaning / nuance**
 
 There is no way that...; it cannot be true that...
 
-### Usage
+**Usage**
 
 Used to strongly deny a possibility based on logic, knowledge, or the speaker's conviction.
 
 - はずがない: something is not expected or logically possible
 - わけがない: emphasizes that there is absolutely no reason or possibility
 
-### Examples
+**Examples**
 
 <details>
 <summary>彼がそんなことをするはずがない。</summary>
@@ -2354,7 +2354,7 @@ The speaker considers the action impossible or contrary to expectations.
 The speaker draws a negative conclusion from the situation.
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～に決まっている]]
 - [[～に違いない]]
@@ -2364,16 +2364,16 @@ The speaker draws a negative conclusion from the situation.
 
 ## ～からといって
 
-### Form
+**Form**
 
 - Plain form + からといって
 - N + だからといって
 
-### Meaning / nuance
+**Meaning / nuance**
 
 Just because... doesn't mean...
 
-### Usage
+**Usage**
 
 Used to reject a conclusion that someone might draw from a particular reason.
 
@@ -2382,7 +2382,7 @@ Often followed by:
 - ～とは限らない
 - ～とは言えない
 
-### Examples
+**Examples**
 
 <details>
 <summary>日本語が上手だからといって、日本の文化を全部知っているわけではない。</summary>
@@ -2414,7 +2414,7 @@ The first fact does not guarantee the second.
 The reason does not justify the action.
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～とは限らない]]
 - [[～わけではない]]
@@ -2424,22 +2424,22 @@ The reason does not justify the action.
 
 ## ～とは限らない
 
-### Form
+**Form**
 
 - Plain form + とは限らない
 - N / な-adjective + とは限らない
 
-### Meaning / nuance
+**Meaning / nuance**
 
 Not necessarily; it is not always the case that...
 
-### Usage
+**Usage**
 
 Used to say that something is not always true, even if it is generally expected.
 
 It does not completely deny the possibility; it denies that the statement is universally true.
 
-### Examples
+**Examples**
 
 <details>
 <summary>高いものが必ずしもいいとは限らない。</summary>
@@ -2471,7 +2471,7 @@ The situation does not guarantee the expected result.
 とは限らない challenges an assumption.
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～からといって]]
 - [[～わけではない]]
@@ -2481,22 +2481,22 @@ The situation does not guarantee the expected result.
 
 ## ～に違いない
 
-### Form
+**Form**
 
 - Plain form + に違いない
 - N / な-adjective + に違いない
 
-### Meaning / nuance
+**Meaning / nuance**
 
 Must be...; there is no doubt that...
 
-### Usage
+**Usage**
 
 Used when the speaker is highly confident that something is true, based on evidence or reasoning.
 
 It is stronger than ～だろうと思う.
 
-### Examples
+**Examples**
 
 <details>
 <summary>電気がついているから、彼は家にいるに違いない。</summary>
@@ -2528,7 +2528,7 @@ The speaker makes a confident inference from evidence.
 The speaker confidently predicts the result.
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～はずだ]]
 - [[～に決まっている]]
@@ -2538,16 +2538,16 @@ The speaker confidently predicts the result.
 
 ## ～かと思った
 
-### Form
+**Form**
 
 - Plain form + かと思った
 - N / な-adjective + かと思った
 
-### Meaning / nuance
+**Meaning / nuance**
 
 I thought that...; I thought something was about to happen.
 
-### Usage
+**Usage**
 
 Used to describe:
 - A thought or impression in the past
@@ -2558,7 +2558,7 @@ Often appears in expressions such as:
 - ～かと思ったら
 - ～かと思うほど
 
-### Examples
+**Examples**
 
 <details>
 <summary>もう帰ったかと思った。</summary>
@@ -2590,7 +2590,7 @@ A common expression used when something was extremely frightening or difficult.
 かと思ったら describes an unexpected change immediately afterward.
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～かと思う]]
 - [[～ところ]]
@@ -2600,14 +2600,14 @@ A common expression used when something was extremely frightening or difficult.
 
 ## ～からこそ
 
-### Form
+**Form**
 
 - V plain form + からこそ
 - い-adjective + からこそ
 - な-adjective + だからこそ
 - N + だからこそ
 
-### Meaning / nuance
+**Meaning / nuance**
 
 Precisely because; exactly because.
 
@@ -2615,13 +2615,13 @@ Precisely because; exactly because.
 
 It is stronger than ordinary から.
 
-### Usage
+**Usage**
 
 Used to emphasize the reason behind an action, feeling, or conclusion.
 
 Often expresses that something happened or is possible **because of a particular circumstance**, sometimes despite difficulty.
 
-### Examples
+**Examples**
 
 <details>
 <summary>日本に住んでいるからこそ、日本の文化を深く学べる。</summary>
@@ -2653,7 +2653,7 @@ Failure is emphasized as the reason for gaining valuable experience.
 だからこそ emphasizes that the relationship is the reason for the speaker's intention.
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～から]] — because
 - [[～からといって]] — just because... doesn't mean...
@@ -2664,22 +2664,22 @@ Failure is emphasized as the reason for gaining valuable experience.
 
 ## ～というN
 
-### Form
+**Form**
 
 - N + という + N
 
-### Meaning / nuance
+**Meaning / nuance**
 
 - A noun introduced by its name, title, or description.
 - Means **“N called…”**, **“the N known as…”**, or **“the N that…”**.
 - Often used when introducing something unfamiliar or specifying exactly what you mean.
 
-### Usage
+**Usage**
 
 - The noun after という is the category or thing being described.
 - Can also introduce a name or quotation.
 
-### Examples
+**Examples**
 
 <details>
 <summary>「日本語能力試験」という試験を受けます。</summary>
@@ -2703,7 +2703,7 @@ The first noun identifies the name of the exam.
 
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～ということ]]
 - [[～とのことだ]]
@@ -2712,21 +2712,21 @@ The first noun identifies the name of the exam.
 
 ## ～って + N
 
-### Form
+**Form**
 
 - N + って + N
 
-### Meaning / nuance
+**Meaning / nuance**
 
 - Casual version of **という**.
 - Means **“called…”**, **“the N named…”**, or **“the N that…”**.
 
-### Usage
+**Usage**
 
 - Common in conversation.
 - Less formal than という.
 
-### Examples
+**Examples**
 
 <details>
 <summary>「ポケモン」ってゲームを知っていますか。</summary>
@@ -2750,7 +2750,7 @@ Casual spoken equivalent of 山田さんという人.
 
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～というN]]
 
@@ -2758,23 +2758,23 @@ Casual spoken equivalent of 山田さんという人.
 
 ## ～って
 
-### Form
+**Form**
 
 - N + って
 - Sentence + って
 
-### Meaning / nuance
+**Meaning / nuance**
 
 - Casual topic marker, similar to **は**.
 - Can also introduce something someone said or something being discussed.
 - Often carries the feeling of **“as for…”**, **“you know…”**, or **“I heard that…”**.
 
-### Usage
+**Usage**
 
 - Used mainly in conversation.
 - Depending on context, it can replace は, という, or と.
 
-### Examples
+**Examples**
 
 <details>
 <summary>日本語って難しいね。</summary>
@@ -2798,7 +2798,7 @@ Casual spoken equivalent of 山田さんという人.
 
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～というN]]
 - [[～とのことだ]]
@@ -2807,21 +2807,21 @@ Casual spoken equivalent of 山田さんという人.
 
 ## ～につき
 
-### Form
+**Form**
 
 - N + につき
 
-### Meaning / nuance
+**Meaning / nuance**
 
 - **Per / for each**
 - **Due to / because of** — formal notices and announcements
 
-### Usage
+**Usage**
 
 - Often appears in written notices, announcements, and formal explanations.
 - The meaning depends on the noun and context.
 
-### Examples
+**Examples**
 
 <details>
 <summary>入場料は一人につき千円です。</summary>
@@ -2845,7 +2845,7 @@ Casual spoken equivalent of 山田さんという人.
 
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～あたり]]
 - [[～ために]]
@@ -2854,12 +2854,12 @@ Casual spoken equivalent of 山田さんという人.
 
 ## ～によって・～によるN
 
-### Form
+**Form**
 
 - N + によって
 - N + による + N
 
-### Meaning / nuance
+**Meaning / nuance**
 
 Common meanings:
 
@@ -2868,13 +2868,13 @@ Common meanings:
 - **Depending on** — variation
 - **By** — agent in passive sentences
 
-### Usage
+**Usage**
 
 - によって is followed by a clause.
 - による is followed by a noun.
 - The exact meaning depends on context.
 
-### Examples
+**Examples**
 
 <details>
 <summary>インターネットによって、世界中の情報が得られる。</summary>
@@ -2920,7 +2920,7 @@ Common meanings:
 
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～に対して]]
 - [[～を通じて・～を通して]]
@@ -2929,25 +2929,25 @@ Common meanings:
 
 ## ～に対して・～に対し・～に対するN
 
-### Form
+**Form**
 
 - N + に対して
 - N + に対し
 - N + に対する + N
 
-### Meaning / nuance
+**Meaning / nuance**
 
 - **Toward / to** — an attitude or action directed at someone
 - **In response to** — a reaction
 - **Whereas / in contrast to** — comparison between two things
 
-### Usage
+**Usage**
 
 - に対して is followed by a clause.
 - に対し is a more formal or written form.
 - に対する modifies a noun.
 
-### Examples
+**Examples**
 
 <details>
 <summary>先生に対して、失礼なことを言ってはいけない。</summary>
@@ -2982,7 +2982,7 @@ Common meanings:
 
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～によって]]
 - [[～について]]
@@ -2992,23 +2992,23 @@ Common meanings:
 
 ## ～を通じて・～を通して
 
-### Form
+**Form**
 
 - N + を通じて
 - N + を通して
 
-### Meaning / nuance
+**Meaning / nuance**
 
 - **Through / via** — a medium or intermediary
 - **Throughout / over the course of** — a period of time
 
-### Usage
+**Usage**
 
 - Both forms are often interchangeable.
 - を通じて can sound slightly more formal.
 - を通して often emphasizes the process or experience of doing something through a medium.
 
-### Examples
+**Examples**
 
 <details>
 <summary>友達を通して、その人と知り合った。</summary>
@@ -3032,7 +3032,7 @@ The friend is the intermediary.
 
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～によって]]
 - [[～にわたって]]
@@ -3041,7 +3041,7 @@ The friend is the intermediary.
 
 ## ～のように・～のようなN・～みたい
 
-### Form
+**Form**
 
 - N + のように + Verb / Adjective
 - N + のような + N
@@ -3049,19 +3049,19 @@ The friend is the intermediary.
 - N + みたいな + N
 - N + みたいだ
 
-### Meaning / nuance
+**Meaning / nuance**
 
 - **Like / as if / similar to**
 - Used to describe resemblance or give an example.
 
-### Usage
+**Usage**
 
 - のように modifies a verb or adjective.
 - のような modifies a noun.
 - みたい is a casual equivalent of よう.
 - みたい can also be used at the end of a sentence.
 
-### Examples
+**Examples**
 
 <details>
 <summary>彼は子供のように笑った。</summary>
@@ -3096,7 +3096,7 @@ The friend is the intermediary.
 
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～ように]]
 - [[～ような]]
@@ -3105,23 +3105,23 @@ The friend is the intermediary.
 
 ## ～によれば・～によると
 
-### Form
+**Form**
 
 - N + によれば
 - N + によると
 
-### Meaning / nuance
+**Meaning / nuance**
 
 - **According to…**
 - Introduces information obtained from a source.
 
-### Usage
+**Usage**
 
 - Often followed by ～そうだ, ～らしい, or ～ということだ.
 - によると is very common in conversation.
 - によれば is slightly more formal.
 
-### Examples
+**Examples**
 
 <details>
 <summary>天気予報によると、明日は雨だそうだ。</summary>
@@ -3145,7 +3145,7 @@ The friend is the intermediary.
 
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～そうだ]]
 - [[～らしい]]
@@ -3155,22 +3155,22 @@ The friend is the intermediary.
 
 ## ～について・～についてのN
 
-### Form
+**Form**
 
 - N + について
 - N + についての + N
 
-### Meaning / nuance
+**Meaning / nuance**
 
 - **About / concerning**
 - Indicates the topic of thought, discussion, research, or information.
 
-### Usage
+**Usage**
 
 - について is followed by a verb or clause.
 - についての modifies a noun.
 
-### Examples
+**Examples**
 
 <details>
 <summary>日本の文化について勉強しています。</summary>
@@ -3194,7 +3194,7 @@ The friend is the intermediary.
 
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～に対して]]
 - [[～にとって]]
@@ -3203,21 +3203,21 @@ The friend is the intermediary.
 
 ## ～にとって
 
-### Form
+**Form**
 
 - N + にとって
 
-### Meaning / nuance
+**Meaning / nuance**
 
 - **For / from the perspective of**
 - Expresses how something is evaluated or matters to a particular person or group.
 
-### Usage
+**Usage**
 
 - Commonly followed by an evaluation or judgment.
 - Often used with 大切, 必要, 難しい, 重要, or similar expressions.
 
-### Examples
+**Examples**
 
 <details>
 <summary>私にとって、家族が一番大切です。</summary>
@@ -3241,7 +3241,7 @@ The judgment is made from that group's perspective.
 
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～について]]
 - [[～に対して]]
@@ -3250,24 +3250,24 @@ The judgment is made from that group's perspective.
 
 ## ～に向けに・～に向けだ・～に向けのN
 
-### Form
+**Form**
 
 - N + に向けて
 - N + に向けた + N
 - N + に向けの + N
 
-### Meaning / nuance
+**Meaning / nuance**
 
 - **For / aimed at / directed toward**
 - Indicates the target audience, goal, or direction of an effort.
 
-### Usage
+**Usage**
 
 - に向けて is the usual form before a verb.
 - に向けた and に向けの modify a noun.
 - The form に向けだ is not normally used; use **に向けて** or **に向けた**.
 
-### Examples
+**Examples**
 
 <details>
 <summary>来年の試験に向けて、勉強を始めた。</summary>
@@ -3302,7 +3302,7 @@ The judgment is made from that group's perspective.
 
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～向き]]
 - [[～にとって]]
@@ -3311,21 +3311,21 @@ The judgment is made from that group's perspective.
 
 ## ～向き
 
-### Form
+**Form**
 
 - N + 向き
 
-### Meaning / nuance
+**Meaning / nuance**
 
 - **Suitable for / designed for / appropriate for**
 - Describes something that fits a particular person, purpose, or situation.
 
-### Usage
+**Usage**
 
 - Often used in compounds such as 初心者向き, 子供向き, or 夏向き.
 - Usually describes suitability, not necessarily the intended audience.
 
-### Examples
+**Examples**
 
 <details>
 <summary>この本は初心者向きです。</summary>
@@ -3347,7 +3347,7 @@ The judgment is made from that group's perspective.
 
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～に向けて]]
 - [[～向け]]
@@ -3356,24 +3356,24 @@ The judgment is made from that group's perspective.
 
 ## ～抜きで
 
-### Form
+**Form**
 
 - N + 抜きで
 - N + 抜きにして
 - N + 抜きの + N
 
-### Meaning / nuance
+**Meaning / nuance**
 
 - **Without / excluding / leaving out**
 - Indicates that something normally included is omitted.
 
-### Usage
+**Usage**
 
 - Often used with 食事, 冗談, 説明, or other things that can be omitted.
 - 抜きで is casual and common.
 - 抜きにして can also mean “putting aside” a topic or consideration.
 
-### Examples
+**Examples**
 
 <details>
 <summary>今日は冗談抜きで話したい。</summary>
@@ -3395,7 +3395,7 @@ The judgment is made from that group's perspective.
 
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～なしで]]
 - [[～を除いて]]
@@ -3404,21 +3404,21 @@ The judgment is made from that group's perspective.
 
 ## ～だらけ
 
-### Form
+**Form**
 
 - N + だらけ
 
-### Meaning / nuance
+**Meaning / nuance**
 
 - **Full of / covered with / nothing but**
 - Usually expresses an excessive amount of something, often undesirable.
 
-### Usage
+**Usage**
 
 - Common with things such as ゴミ, 間違い, 傷, or 汗.
 - Often carries a negative or critical nuance.
 
-### Examples
+**Examples**
 
 <details>
 <summary>この作文は間違いだらけだ。</summary>
@@ -3440,7 +3440,7 @@ The judgment is made from that group's perspective.
 
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～ばかり]]
 - [[～まみれ]]
@@ -3449,24 +3449,24 @@ The judgment is made from that group's perspective.
 
 ## ～さえ
 
-### Form
+**Form**
 
 - N + さえ
 - N + さえ + ～ば / ～なら
 
-### Meaning / nuance
+**Meaning / nuance**
 
 - **Even**
 - Emphasizes an extreme or surprising example.
 - In conditional patterns, means **“as long as…”** or **“if only…”**.
 
-### Usage
+**Usage**
 
 - Often replaces particles such as が or を.
 - With other particles, it can appear as にさえ, でさえ, or からさえ.
 - Nさえ～ば expresses that one condition is sufficient.
 
-### Examples
+**Examples**
 
 <details>
 <summary>名前さえ覚えていない。</summary>
@@ -3490,7 +3490,7 @@ The judgment is made from that group's perspective.
 
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～まで]]
 - [[～しか]]
@@ -3500,24 +3500,24 @@ The judgment is made from that group's perspective.
 
 ## ～なんか・～なんて
 
-### Form
+**Form**
 
 - N + なんか
 - N + なんて
 
-### Meaning / nuance
+**Meaning / nuance**
 
 - **Things like… / someone like…**
 - Can express surprise, contempt, modesty, or a dismissive attitude.
 - Sometimes used to make an example sound less important.
 
-### Usage
+**Usage**
 
 - なんか is generally more casual.
 - なんて often emphasizes surprise or emotion.
 - The tone depends heavily on context.
 
-### Examples
+**Examples**
 
 <details>
 <summary>私なんか、まだまだです。</summary>
@@ -3541,7 +3541,7 @@ The judgment is made from that group's perspective.
 
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～さえ]]
 - [[～なんて・～なんか + じゃない]]
@@ -3550,22 +3550,22 @@ The judgment is made from that group's perspective.
 
 ## ～らしい
 
-### Form
+**Form**
 
 - N + らしい
 
-### Meaning / nuance
+**Meaning / nuance**
 
 - **Typical of / characteristic of**
 - Describes something that matches the expected nature of a person or thing.
 - Can also mean **“apparently / I heard that”** when attached to a sentence.
 
-### Usage
+**Usage**
 
 - Nらしい describes something characteristic.
 - Plain form + らしい reports information or an impression.
 
-### Examples
+**Examples**
 
 <details>
 <summary>今日は春らしい暖かい日だ。</summary>
@@ -3589,7 +3589,7 @@ The judgment is made from that group's perspective.
 
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～ようだ]]
 - [[～みたい]]
@@ -3599,23 +3599,23 @@ The judgment is made from that group's perspective.
 
 ## ～って
 
-### Form
+**Form**
 
 - N + って
 - Sentence + って
 
-### Meaning / nuance
+**Meaning / nuance**
 
 - Casual form of **という** or **と**.
 - Can introduce a name, topic, quotation, or reported information.
 
-### Usage
+**Usage**
 
 - When followed by a noun, it can mean “called…”
 - At the end of a quoted statement, it can mean “I heard that…”
 - As a topic marker, it is similar to は.
 
-### Examples
+**Examples**
 
 <details>
 <summary>「富士山」って山を知ってる？</summary>
@@ -3650,7 +3650,7 @@ The judgment is made from that group's perspective.
 
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～というN]]
 - [[～ということ]]
@@ -3660,21 +3660,21 @@ The judgment is made from that group's perspective.
 
 ## ～のことだから
 
-### Form
+**Form**
 
 - N + のことだから
 
-### Meaning / nuance
+**Meaning / nuance**
 
 - **Knowing N / knowing what N is like**
 - Makes a prediction or judgment based on someone's usual character or behavior.
 
-### Usage
+**Usage**
 
 - Usually used when the speaker knows the person or thing well.
 - Often followed by きっと, はず, or a prediction.
 
-### Examples
+**Examples**
 
 <details>
 <summary>彼のことだから、きっと時間を守るだろう。</summary>
@@ -3696,7 +3696,7 @@ The prediction is based on what the speaker knows about him.
 
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～からには]]
 - [[～はずだ]]
@@ -3705,22 +3705,22 @@ The prediction is based on what the speaker knows about him.
 
 ## ～のまま
 
-### Form
+**Form**
 
 - N + のまま
 - N + のままで
 
-### Meaning / nuance
+**Meaning / nuance**
 
 - **As it is / remaining in the same state**
 - Indicates that something stays unchanged.
 
-### Usage
+**Usage**
 
 - Often used with 状態, 服, 靴, or other nouns describing a state or condition.
 - Can describe doing something without changing one's condition.
 
-### Examples
+**Examples**
 
 <details>
 <summary>靴のまま、部屋に入らないでください。</summary>
@@ -3742,7 +3742,7 @@ The prediction is based on what the speaker knows about him.
 
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～まま]]
 - [[～っぱなし]]
@@ -3751,22 +3751,22 @@ The prediction is based on what the speaker knows about him.
 
 ## ～の最中に・～の最中だ
 
-### Form
+**Form**
 
 - N + の最中に
 - N + の最中だ
 
-### Meaning / nuance
+**Meaning / nuance**
 
 - **In the middle of / during**
 - Indicates that something is happening at a particular moment.
 
-### Usage
+**Usage**
 
 - Used with nouns describing activities or events, such as 会議, 食事, or 仕事.
 - Often emphasizes that another event happened while the activity was in progress.
 
-### Examples
+**Examples**
 
 <details>
 <summary>会議の最中に、電話が鳴った。</summary>
@@ -3788,7 +3788,7 @@ The prediction is based on what the speaker knows about him.
 
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～最中に]]
 - [[～ところ]]
@@ -3797,23 +3797,23 @@ The prediction is based on what the speaker knows about him.
 
 ## ～なんか・～なんて + じゃない
 
-### Form
+**Form**
 
 - N + なんか / なんて + じゃない
 - N + なんか / なんて + ではない
 
-### Meaning / nuance
+**Meaning / nuance**
 
 - **It's not something like… / I'm not…**
 - Rejects or denies an idea, often with emphasis.
 - Can express that something is not as insignificant, easy, or simple as someone thinks.
 
-### Usage
+**Usage**
 
 - なんか and なんて add a dismissive or emphatic tone.
 - じゃない is casual; ではない is more formal.
 
-### Examples
+**Examples**
 
 <details>
 <summary>これは簡単な仕事なんかじゃない。</summary>
@@ -3837,7 +3837,7 @@ The prediction is based on what the speaker knows about him.
 
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～なんか・～なんて]]
 - [[～わけではない]]
@@ -3846,22 +3846,22 @@ The prediction is based on what the speaker knows about him.
 
 ## ～なんか + いない・いられない
 
-### Form
+**Form**
 
 - N + なんか + いない
 - N + なんか + いられない
 
-### Meaning / nuance
+**Meaning / nuance**
 
 - **There is no such person as… / I can't stay…**
 - なんか adds emphasis, often expressing rejection or determination.
 
-### Usage
+**Usage**
 
 - なんか + いない can deny the existence or presence of someone.
 - なんか + いられない can express that the speaker cannot remain in a certain state or situation.
 
-### Examples
+**Examples**
 
 <details>
 <summary>そんな人なんかいないよ。</summary>
@@ -3885,7 +3885,7 @@ The prediction is based on what the speaker knows about him.
 
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～てはいられない]]
 - [[～なんか・～なんて]]
@@ -3894,23 +3894,23 @@ The prediction is based on what the speaker knows about him.
 
 ## ～はもちろん～も
 
-### Form
+**Form**
 
 - A + はもちろん + B + も
 - N + はもちろん + N + も
 
-### Meaning / nuance
+**Meaning / nuance**
 
 - **Not only A, but also B**
 - Emphasizes that A is naturally included, and B is included as well.
 
-### Usage
+**Usage**
 
 - A is something expected or obvious.
 - B adds another item or point.
 - Often used with nouns, but can also introduce clauses.
 
-### Examples
+**Examples**
 
 <details>
 <summary>日本語はもちろん、英語も話せます。</summary>
@@ -3932,7 +3932,7 @@ The prediction is based on what the speaker knows about him.
 
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～ばかりでなく～も]]
 - [[～ばかりか]]
@@ -3941,22 +3941,22 @@ The prediction is based on what the speaker knows about him.
 
 ## ～は～ほど～ない
 
-### Form
+**Form**
 
 - N + は + N + ほど + ～ない
 - A + は + B + ほど + adjective + ない
 
-### Meaning / nuance
+**Meaning / nuance**
 
 - **A is not as … as B**
 - Compares two things and says that A does not reach the degree of B.
 
-### Usage
+**Usage**
 
 - The adjective or verb at the end is usually in a negative form.
 - ほど indicates the comparison standard.
 
-### Examples
+**Examples**
 
 <details>
 <summary>今年の夏は去年ほど暑くない。</summary>
@@ -3978,7 +3978,7 @@ The prediction is based on what the speaker knows about him.
 
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～ほど]]
 - [[～より]]
@@ -3987,25 +3987,25 @@ The prediction is based on what the speaker knows about him.
 
 ## ～こと・～なこと
 
-### Form
+**Form**
 
 - い-adjective + こと
 - な-adjective + なこと
 - N + であること / N + ということ
 
-### Meaning / nuance
+**Meaning / nuance**
 
 - **The fact that… / being…**
 - Turns an adjective or noun description into a noun-like expression.
 - Can describe a quality, state, or fact.
 
-### Usage
+**Usage**
 
 - い-adjectives connect directly to こと.
 - な-adjectives use な before こと.
 - Nouns commonly use であること or ということ when expressing a fact.
 
-### Examples
+**Examples**
 
 <details>
 <summary>一人で旅行することは楽しい。</summary>
@@ -4038,7 +4038,7 @@ The prediction is based on what the speaker knows about him.
 
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～ということ]]
 - [[～のは～ことだ]]
@@ -4047,22 +4047,22 @@ The prediction is based on what the speaker knows about him.
 
 ## ～といったら
 
-### Form
+**Form**
 
 - N + といったら
 
-### Meaning / nuance
+**Meaning / nuance**
 
 - **When it comes to…**
 - Introduces a topic that strongly evokes a characteristic, impression, or example.
 - Can express surprise or strong emotion about something.
 
-### Usage
+**Usage**
 
 - Often followed by a description or evaluation.
 - Can emphasize how remarkable or characteristic something is.
 
-### Examples
+**Examples**
 
 <details>
 <summary>日本の春といったら、やっぱり桜だ。</summary>
@@ -4084,7 +4084,7 @@ The prediction is based on what the speaker knows about him.
 
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～というと]]
 - [[～といえば]]
@@ -4093,23 +4093,23 @@ The prediction is based on what the speaker knows about him.
 
 ## ～なんか・～なんて + じゃない
 
-### Form
+**Form**
 
 - な-adjective + なんか / なんて + じゃない
 - N + なんか / なんて + じゃない
 
-### Meaning / nuance
+**Meaning / nuance**
 
 - **It's not… / It's not something like…**
 - Rejects or denies a description, often with emphasis.
 - Can express that something is not as insignificant or easy as someone thinks.
 
-### Usage
+**Usage**
 
 - なんか and なんて add a casual, dismissive, or emphatic tone.
 - ではない is the more formal form.
 
-### Examples
+**Examples**
 
 <details>
 <summary>この仕事は簡単なんかじゃない。</summary>
@@ -4133,7 +4133,7 @@ The prediction is based on what the speaker knows about him.
 
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～なんか・～なんて]]
 - [[～わけではない]]
@@ -4142,23 +4142,23 @@ The prediction is based on what the speaker knows about him.
 
 ## ～とは限らない
 
-### Form
+**Form**
 
 - な-adjective + とは限らない
 - N + とは限らない
 - Plain form + とは限らない
 
-### Meaning / nuance
+**Meaning / nuance**
 
 - **Not necessarily…**
 - Says that something is not always true or guaranteed.
 
-### Usage
+**Usage**
 
 - Often used to correct a general assumption.
 - Does not mean the opposite is always true; it only denies certainty.
 
-### Examples
+**Examples**
 
 <details>
 <summary>高い物が必ずしもいいとは限らない。</summary>
@@ -4180,7 +4180,7 @@ The prediction is based on what the speaker knows about him.
 
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～必ずしも～ない]]
 - [[～からといって]]
@@ -4189,26 +4189,26 @@ The prediction is based on what the speaker knows about him.
 
 ## ～であるかのようだ・～であるかのように・～であるかのようなN
 
-### Form
+**Form**
 
 - な-adjective + であるかのようだ
 - N + であるかのようだ
 - な-adjective / N + であるかのように + Verb
 - な-adjective / N + であるかのような + N
 
-### Meaning / nuance
+**Meaning / nuance**
 
 - **As if… / as though…**
 - Describes something as if it were true, even though it may not actually be.
 
-### Usage
+**Usage**
 
 - かのようだ ends a sentence.
 - かのように modifies a verb or describes how an action is done.
 - かのような modifies a noun.
 - This construction is relatively formal or literary.
 
-### Examples
+**Examples**
 
 <details>
 <summary>彼は何も知らないかのように話した。</summary>
@@ -4241,7 +4241,7 @@ The prediction is based on what the speaker knows about him.
 
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～ようだ]]
 - [[～みたい]]
@@ -4251,22 +4251,22 @@ The prediction is based on what the speaker knows about him.
 
 ## ～ばかりでなく～も
 
-### Form
+**Form**
 
 - な-adjective + な / N + ばかりでなく + ～も
 - Plain form + ばかりでなく + ～も
 
-### Meaning / nuance
+**Meaning / nuance**
 
 - **Not only…, but also…**
 - Adds another fact or quality to the first.
 
-### Usage
+**Usage**
 
 - The second part commonly uses も.
 - Similar to はもちろん～も, but ばかりでなく more directly emphasizes that the range is wider than expected.
 
-### Examples
+**Examples**
 
 <details>
 <summary>彼は親切なばかりでなく、頭もいい。</summary>
@@ -4286,7 +4286,7 @@ The prediction is based on what the speaker knows about him.
 
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～はもちろん～も]]
 - [[～ばかりか]]
@@ -4295,22 +4295,22 @@ The prediction is based on what the speaker knows about him.
 
 ## ～ばかりか
 
-### Form
+**Form**
 
 - N + ばかりか
 - Plain form + ばかりか
 
-### Meaning / nuance
+**Meaning / nuance**
 
 - **Not only…, but even… / not only…, but also…**
 - Adds an unexpected or more extreme fact.
 
-### Usage
+**Usage**
 
 - Often followed by も, まで, or さえ.
 - The second item can be more surprising or significant than the first.
 
-### Examples
+**Examples**
 
 <details>
 <summary>彼は日本語ばかりか、中国語も話せる。</summary>
@@ -4332,7 +4332,7 @@ The prediction is based on what the speaker knows about him.
 
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～ばかりでなく～も]]
 - [[～はもちろん～も]]
@@ -4341,24 +4341,24 @@ The prediction is based on what the speaker knows about him.
 
 ## ～くせに
 
-### Form
+**Form**
 
 - な-adjective + な + くせに
 - N + の + くせに
 - Plain form + くせに
 
-### Meaning / nuance
+**Meaning / nuance**
 
 - **Even though… / despite…**
 - Expresses criticism, dissatisfaction, or a contradiction between someone's situation and behavior.
 
-### Usage
+**Usage**
 
 - Usually used when the speaker feels that the result or behavior is unreasonable.
 - Often carries a negative or accusing tone.
 - Unlike のに, くせに tends to imply criticism or blame.
 
-### Examples
+**Examples**
 
 <details>
 <summary>彼はお金がないくせに、よく買い物をする。</summary>
@@ -4380,7 +4380,7 @@ The speaker criticizes the contradiction.
 
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～のに]]
 - [[～わりに]]
@@ -4389,25 +4389,25 @@ The speaker criticizes the contradiction.
 
 ## ～せい
 
-### Form
+**Form**
 
 - い-adjective + せい
 - な-adjective + な + せい
 - N + の + せい
 - Plain form + せい
 
-### Meaning / nuance
+**Meaning / nuance**
 
 - **Because of… / due to…**
 - Indicates a cause, usually one that leads to an undesirable result or is blamed for something.
 
-### Usage
+**Usage**
 
 - Often followed by ～で, ～か, or a result clause.
 - せいで directly attributes the result to the cause.
 - せいか expresses uncertainty about the cause: “perhaps because…”
 
-### Examples
+**Examples**
 
 <details>
 <summary>雨のせいで、試合が中止になった。</summary>
@@ -4431,7 +4431,7 @@ The speaker criticizes the contradiction.
 
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～おかげで]]
 - [[～ために]]
@@ -4441,23 +4441,23 @@ The speaker criticizes the contradiction.
 
 ## ～たとたんに
 
-### Form
+**Form**
 
 - Vた + とたんに
 - Vた + とたん
 
-### Meaning / nuance
+**Meaning / nuance**
 
 - **The moment… / As soon as…**
 - Describes something that happened immediately after another action or event.
 
-### Usage
+**Usage**
 
 - The first action is usually completed before the second event occurs.
 - Often describes an unexpected or uncontrollable event.
 - The following event is generally not a deliberate action or command by the speaker.
 
-### Examples
+**Examples**
 
 <details>
 <summary>家を出たとたんに、雨が降り始めた。</summary>
@@ -4479,7 +4479,7 @@ The speaker criticizes the contradiction.
 
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～たら]]
 - [[～と]]
@@ -4488,26 +4488,26 @@ The speaker criticizes the contradiction.
 
 ## ～ほど
 
-### Form
+**Form**
 
 - N + ほど
 - Vる + ほど
 - い-adjective + ほど
 - な-adjective + な + ほど
 
-### Meaning / nuance
+**Meaning / nuance**
 
 - **To the extent that… / so… that…**
 - **About / approximately** when expressing quantity or degree.
 - Indicates the degree or extent of something.
 
-### Usage
+**Usage**
 
 - Can express that one thing increases or decreases in proportion to another.
 - In comparisons, often appears in patterns such as ～ほど～ない.
 - The specific meaning depends on the construction.
 
-### Examples
+**Examples**
 
 <details>
 <summary>立てないほど疲れている。</summary>
@@ -4542,7 +4542,7 @@ The speaker criticizes the contradiction.
 
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～は～ほど～ない]]
 - [[～ば～ほど]]
@@ -4551,25 +4551,25 @@ The speaker criticizes the contradiction.
 
 ## ～なら
 
-### Form
+**Form**
 
 - N + なら
 - な-adjective + なら
 - い-adjective + なら
 - Plain form + なら
 
-### Meaning / nuance
+**Meaning / nuance**
 
 - **If… / If it's…**
 - Sets a condition or takes something mentioned by the other person as the basis for a response.
 
-### Usage
+**Usage**
 
 - Often used when responding to information or a topic already introduced.
 - Can express advice, suggestions, or judgments based on that condition.
 - N and な-adjectives can connect directly with なら.
 
-### Examples
+**Examples**
 
 <details>
 <summary>日本へ行くなら、京都もおすすめです。</summary>
@@ -4591,7 +4591,7 @@ The speaker criticizes the contradiction.
 
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～たら]]
 - [[～ば]]
@@ -4601,25 +4601,25 @@ The speaker criticizes the contradiction.
 
 ## ～た・だ + っけ・んだっけ
 
-### Form
+**Form**
 
 - Vた + っけ
 - い-adjective + かったっけ
 - な-adjective / N + だったっけ
 - Plain form + んだっけ
 
-### Meaning / nuance
+**Meaning / nuance**
 
 - **Was it…? / What was… again?**
 - Used when trying to remember or confirm something.
 
-### Usage
+**Usage**
 
 - っけ is casual and often used in conversation or inner thoughts.
 - んだっけ adds a feeling of recalling or checking the background of something.
 - Can be used with past or present information, depending on the form.
 
-### Examples
+**Examples**
 
 <details>
 <summary>あの店、何時に閉まったっけ。</summary>
@@ -4643,7 +4643,7 @@ The speaker criticizes the contradiction.
 
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～っけ]]
 - [[～んだ]]
@@ -4652,26 +4652,26 @@ The speaker criticizes the contradiction.
 
 ## ～た・だ + って
 
-### Form
+**Form**
 
 - Vた + って
 - い-adjective + かったって
 - な-adjective / N + だったって
 - Plain sentence + って
 
-### Meaning / nuance
+**Meaning / nuance**
 
 - **I heard that… / They said that…**
 - Casual quotation or reported information.
 - Can also mean **“even if…”** in certain constructions.
 
-### Usage
+**Usage**
 
 - As reported information, って is a casual form of と or ということ.
 - The reporting verb, such as 言っていた or 聞いた, is often omitted.
 - In the meaning “even if,” it is often followed by a negative or contrasting statement.
 
-### Examples
+**Examples**
 
 <details>
 <summary>田中さん、昨日来なかったって。</summary>
@@ -4695,7 +4695,7 @@ The speaker criticizes the contradiction.
 
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～って]]
 - [[～ても]]
@@ -4705,7 +4705,7 @@ The speaker criticizes the contradiction.
 
 ## ～かわりに・～にかわって・～にかわり
 
-### Form
+**Form**
 
 - Vる / Vた + かわりに
 - N + のかわりに
@@ -4713,20 +4713,20 @@ The speaker criticizes the contradiction.
 - N + にかわり
 - N + にかわる + N
 
-### Meaning / nuance
+**Meaning / nuance**
 
 - **Instead of / in place of**
 - **In exchange for / in return for**
 - **On behalf of**
 
-### Usage
+**Usage**
 
 - かわりに can indicate substitution or compensation.
 - にかわって indicates that someone or something takes another's place.
 - にかわり is a more formal or written form.
 - にかわる + N means “a replacement for” or “something that takes the place of.”
 
-### Examples
+**Examples**
 
 <details>
 <summary>今日は車のかわりに電車で行く。</summary>
@@ -4761,7 +4761,7 @@ The speaker criticizes the contradiction.
 
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～抜きで]]
 - [[～代わりに]]
@@ -4770,25 +4770,25 @@ The speaker criticizes the contradiction.
 
 ## ～おかげ
 
-### Form
+**Form**
 
 - N + のおかげで
 - な-adjective + なおかげで
 - Plain form + おかげで
 - N + のおかげか
 
-### Meaning / nuance
+**Meaning / nuance**
 
 - **Thanks to… / owing to…**
 - Expresses a cause that leads to a positive or welcome result.
 
-### Usage
+**Usage**
 
 - Often used to express gratitude.
 - Can be used with people, circumstances, or actions.
 - おかげか expresses uncertainty about whether something was the cause.
 
-### Examples
+**Examples**
 
 <details>
 <summary>先生のおかげで、試験に合格できた。</summary>
@@ -4812,7 +4812,7 @@ The speaker criticizes the contradiction.
 
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～せい]]
 - [[～ために]]
@@ -4821,24 +4821,24 @@ The speaker criticizes the contradiction.
 
 ## ～とおり・～どおり
 
-### Form
+**Form**
 
 - Vる / Vた + とおり
 - N + のとおり
 - N + どおり
 
-### Meaning / nuance
+**Meaning / nuance**
 
 - **As / according to / in the same way as**
 - Indicates that something happens or is done in accordance with a plan, instruction, or expectation.
 
-### Usage
+**Usage**
 
 - Vる + とおり often means “as one does / as instructed.”
 - Vた + とおり means “as someone did / as something happened.”
 - N + どおり is common with words such as 予定, 説明, and 計画.
 
-### Examples
+**Examples**
 
 <details>
 <summary>説明書のとおりに、組み立ててください。</summary>
@@ -4867,7 +4867,7 @@ The speaker criticizes the contradiction.
 
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～ように]]
 - [[～を通じて・～を通して]]
@@ -4876,25 +4876,25 @@ The speaker criticizes the contradiction.
 
 ## ～くらい・～ぐらい
 
-### Form
+**Form**
 
 - N + くらい / ぐらい
 - Vる + くらい / ぐらい
 - Plain form + くらい / ぐらい
 
-### Meaning / nuance
+**Meaning / nuance**
 
 - **About / approximately**
 - **To the extent that…**
 - Can express an approximate amount or an extreme degree.
 
-### Usage
+**Usage**
 
 - くらい and ぐらい are generally interchangeable.
 - With quantities, they mean “about.”
 - With a clause, they can express the degree or extent of something.
 
-### Examples
+**Examples**
 
 <details>
 <summary>駅まで歩いて十分くらいです。</summary>
@@ -4918,7 +4918,7 @@ The speaker criticizes the contradiction.
 
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～ほど]]
 - [[～くらいなら]]
@@ -4927,25 +4927,25 @@ The speaker criticizes the contradiction.
 
 ## ～ばかり・～ばかりいる
 
-### Form
+**Form**
 
 - N + ばかり
 - Vて + ばかりいる
 - Vた + ばかり
 
-### Meaning / nuance
+**Meaning / nuance**
 
 - **Only / nothing but**
 - **Keep doing… / do nothing but…**
 - Vた + ばかり means **“just did…”**, referring to something that happened recently.
 
-### Usage
+**Usage**
 
 - N + ばかり emphasizes that something is concentrated on one thing.
 - Vて + ばかりいる often expresses criticism or dissatisfaction.
 - Vた + ばかり describes a recent action; the actual time elapsed is subjective.
 
-### Examples
+**Examples**
 
 <details>
 <summary>最近、甘い物ばかり食べている。</summary>
@@ -4980,7 +4980,7 @@ The speaker criticizes the contradiction.
 
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～だけ]]
 - [[～しか～ない]]
@@ -4991,23 +4991,23 @@ The speaker criticizes the contradiction.
 
 ## ～ばいいのに
 
-### Form
+**Form**
 
 - Vば + いいのに
 - い-adjective + ければいいのに
 - な-adjective / N + ならいいのに
 
-### Meaning / nuance
+**Meaning / nuance**
 
 - **I wish… / It would be better if…**
 - Expresses a wish, regret, or dissatisfaction about a situation.
 
-### Usage
+**Usage**
 
 - Often implies that the desired situation is not currently true.
 - Can sound critical when directed at another person.
 
-### Examples
+**Examples**
 
 <details>
 <summary>もっと早く言えばいいのに。</summary>
@@ -5029,7 +5029,7 @@ The speaker expresses regret or dissatisfaction.
 
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～ばよかった]]
 - [[～たらよかったのに]]
@@ -5038,7 +5038,7 @@ The speaker expresses regret or dissatisfaction.
 
 ## ～しかたがない・～しょうがない・～たまらない
 
-### Form
+**Form**
 
 - Vて + しかたがない / しょうがない
 - い-adjective + くて + しかたがない / しょうがない
@@ -5048,19 +5048,19 @@ The speaker expresses regret or dissatisfaction.
 - い-adjective + くて + たまらない
 - な-adjective + で + たまらない
 
-### Meaning / nuance
+**Meaning / nuance**
 
 - **Can't help… / can't stand… / unbearably…**
 - Expresses an intense feeling or sensation that is difficult to control.
 
-### Usage
+**Usage**
 
 - しかたがない and しょうがない express that a feeling or situation cannot be helped.
 - しょうがない is more conversational.
 - たまらない emphasizes an overwhelming feeling or sensation.
 - Often used with emotions, desires, pain, or physical sensations.
 
-### Examples
+**Examples**
 
 <details>
 <summary>試験の結果が気になってしかたがない。</summary>
@@ -5095,9 +5095,8 @@ The speaker expresses regret or dissatisfaction.
 
 </details>
 
-### Related grammar
+**Related grammar**
 
 - [[～てならない]]
 - [[～てしょうがない]]
 - [[～せい]]
-
